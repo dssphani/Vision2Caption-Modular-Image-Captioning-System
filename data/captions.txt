@@ -1,0 +1,3 @@
+image1.jpg	A woman walking with a child on a wooden pier
+image2.jpg	A woman taking a photograph of a dog at night
+image3.jpg	A stack of stones balanced near a river

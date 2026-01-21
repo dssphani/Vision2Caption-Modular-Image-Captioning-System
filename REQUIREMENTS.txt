@@ -1,0 +1,7 @@
+tensorflow
+numpy
+pillow
+matplotlib
+tqdm
+streamlit
+nltk
